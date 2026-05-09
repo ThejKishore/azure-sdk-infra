@@ -1,0 +1,11 @@
+azure:
+    tenantId: ${AZURE_TENANT_ID}
+    subscriptionId: ${AZURE_SUBSCRIPTION_ID}
+    clientId: ${AZURE_CLIENT_ID}
+    clientSecret: ${AZURE_CLIENT_SECRET}
+    resourceGroupName: ${AZURE_RESOURCE_GROUP_NAME:rg-datalake-demo}
+    region: ${AZURE_REGION:centralus}
+    storageAccountName: ${AZURE_STORAGE_ACCOUNT_NAME:thejdatalake}
+    fileSystemName: ${AZURE_FILE_SYSTEM_NAME:raw}
+    allowedSubnetId: ${AZURE_ALLOWED_SUBNET_ID:}
+#    allowedSubnetId: /subscriptions/bc01e45b-fca2-4819-ac40-e8d9aeade6a9/resourceGroups/rg-datalake-demo/providers/Microsoft.Network/virtualNetworks/vnet-datalake-demo/subnets/snet-datalake-demo
